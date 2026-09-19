@@ -1,0 +1,40 @@
+{
+  "name": "vps-login",
+  "version": "1.1.0",
+  "description": "Guided one-command setup for passwordless SSH login to a VPS. Generates a key, installs it on the remote host, writes/updates an SSH config alias, and verifies the connection. Also supports listing and removing configs it manages.",
+  "bin": {
+    "vps-login": "bin/vps-login.js"
+  },
+  "main": "bin/vps-login.js",
+  "type": "commonjs",
+  "engines": {
+    "node": ">=16"
+  },
+  "scripts": {
+    "start": "node bin/vps-login.js"
+  },
+  "repository": {
+   "type": "git",
+   "url": "https://github.com/M3264/vps-login.git"
+  },
+  "keywords": [
+    "ssh",
+    "vps",
+    "cli",
+    "passwordless",
+    "ssh-key",
+    "ssh-config",
+    "devops"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "commander": "^11.1.0",
+    "prompts": "^2.4.2",
+    "ssh2": "^1.15.0"
+  },
+  "files": [
+    "bin",
+    "lib",
+    "README.md"
+  ]
+}
